@@ -1,16 +1,19 @@
-## Hi there 👋
+## About
 
-<!--
-**jfmarci/jfmarci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronics hobbyist from Bohemia. I design and assemble my own boards,
+build LoRa and sensor projects, and am teaching myself C++.
 
-Here are some ideas to get you started:
+## Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **PCB design:** custom boards, from schematic to assembled prototype
+- **Embedded:** ESP32 projects, sensors and local smart home devices
+- **Radio:** LoRa nodes and antennas
+- **Mechanical design:** enclosures and fixtures for 3D printing
+
+## Tools and skills
+
+| Area | |
+| :-- | :-- |
+| **Electronics** | KiCad, ESP32, LoRa, Raspberry Pi |
+| **CAD** | Autodesk Fusion, 3D printing |
+| **Currently learning** | C++ |
